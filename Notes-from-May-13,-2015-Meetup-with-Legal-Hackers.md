@@ -10,6 +10,7 @@ GitHub Repo:
 https://github.com/UMKC-Law/DataSharingAgreement 
 90 Second Blurbs for Each Project (needed before June 6th - Target is May 23)
 Below is System Rules Demo for Sample Agreement:
+Google Doc: https://docs.google.com/document/d/1GVR-ONvc361qMrvgmYJW-blQn8blJDxjFQcmK1YM6iY/edit#
 
 System Rules Approach for Data Sharing Agreements
 
