@@ -5,7 +5,7 @@ The enforcement section of the data sharing agreement provides the term/duration
 
 #Termination
 
-Specificities on when and how the agreement may be terminated are outlined in this section of the data sharing agreement. 
+Specificities on when and how the agreement may be terminated are outlined in this section of the data sharing agreement. If there are any disputes concerning the agreement an adjudication process before a court in the state applicable to the agreement is outlined. 
 
 #Open Terms 
 
