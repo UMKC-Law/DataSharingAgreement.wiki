@@ -22,3 +22,7 @@ Within the agreement it will need to be clear stated what the intended use of th
 #Scope
 
 The Scope of the data is going to the actually data given through the agreement that will be used to try and achieve the purpose set out in the agreement. Additionally, any use outside the scope or purpose of data may trigger the termination or enforcement clause.
+
+#Roles
+
+The obligations of each party, City and User, dictates what is expected of each in respect to the relationships between each party member and to the date being shared. 
