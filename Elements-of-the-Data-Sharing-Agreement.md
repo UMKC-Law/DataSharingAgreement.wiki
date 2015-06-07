@@ -25,4 +25,4 @@ The Scope of the data is going to the actually data given through the agreement 
 
 #Roles
 
-The obligations of each party, City and User, dictates what is expected of each in respect to the relationships between each party member and to the date being shared. 
+The obligations of each party, City and User, dictates what is expected of each in respect to the relationships between each party member and to the data being shared. 
