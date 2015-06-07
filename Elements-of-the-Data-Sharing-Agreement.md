@@ -13,4 +13,12 @@ These type of agreements need to have a certain level of flexibility regarding t
 
 #Definition Section 
 
-With any agreement the parties, date, and the agreement's purpose will be unique to that agreement, which is why a standard definition section that defines the parties and subject matter of the agreement. 
+With any agreement the parties, date, and the agreement's purpose will be unique to that agreement, which is why a standard definition section that defines the parties an. d subject matter of the agreement. 
+
+#Purpose 
+
+Within the agreement it will need to be clear stated what the intended use of the data will be. Additionally, any use outside the scope or purpose of data may trigger the termination or enforcement clause.
+
+#Scope
+
+The Scope of the data is going to the actually data given through the agreement that will be used to try and achieve the purpose set out in the agreement. Additionally, any use outside the scope or purpose of data may trigger the termination or enforcement clause.
