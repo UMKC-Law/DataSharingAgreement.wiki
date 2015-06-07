@@ -1,4 +1,3 @@
-
 #Enforcement
 
 The enforcement section of the data sharing agreement provides the term/duration of the agreement and the parties involved. Additionally, this section outlines the conditions for adhering to the agreement and provides remedies if the agreement is breeched. Applicable laws are also a component of the enforcement. 
@@ -26,3 +25,8 @@ The Scope of the data is going to the actually data given through the agreement 
 #Roles
 
 The obligations of each party, City and User, dictates what is expected of each in respect to the relationships between each party member and to the data being shared. 
+
+
+#Moving Forward
+
+The next task moving forward in this project is going to be building off the top level agreement, and adapt it to more user variables. Some key user variables we are looking at working with are HIPPA, FERPA, along with others. The major challenges that will need to be overcome with regards to those variables is developing the language that does not confine or box the parties, but rather remains flexible and functional to all the parties.   
