@@ -7,4 +7,9 @@ The enforcement section of the data sharing agreement provides the term/duration
 
 Specificities on when and how the agreement may be terminated are outlined in this section of the data sharing agreement. 
 
-#OpenTerms 
+#Open Terms 
+
+These type of agreements need to have a certain level of flexibility regarding their terms to reach the level of functionality hoped for with this project. Thus, we decided to keep the following Length of Agreement, Applicable Laws, and the Enforcement mechanisms as open terms, so the municipality can use whatever language that suits them the best. 
+
+#Definition Section 
+
