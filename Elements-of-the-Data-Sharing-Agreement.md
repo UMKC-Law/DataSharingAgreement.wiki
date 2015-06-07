@@ -1,3 +1,7 @@
+#Overview & Purpose
+
+SmartCity group is working to develop a top-level general data sharing agreement that can be used to produce a data request following the answering of some questions which will help determine what is the appropriate agreement language and what is the appropriate data for the City to allow the user to have access to. 
+
 #Enforcement
 
 The enforcement section of the data sharing agreement provides the term/duration of the agreement and the parties involved. Additionally, this section outlines the conditions for adhering to the agreement and provides remedies if the agreement is breeched. Applicable laws are also a component of the enforcement. 
