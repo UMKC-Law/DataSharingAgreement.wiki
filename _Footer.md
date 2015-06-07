@@ -1,6 +1,1 @@
-Open Terms- 
-
-   
-
-Definitions Section-
 
